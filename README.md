@@ -19,7 +19,7 @@ Training-free activity recognition (sleeping / awake / playing / crying), one-se
 smart_baby_monitor.ipynb      # full pipeline (Colab, T4 GPU), demo cell outputs cleared
 VLM_Baby_Monitor_slides.pdf   # demo-day slides
 fig_*.pdf, make_figs.py       # report figures and the script that draws them
-split_4classes.csv            # exact tuning/test split of the images
+results/split_4classes.csv    # exact tuning/test split of the images
 results/                      # CSV outputs of the final run (20261210_075451)
 requirements.txt              # library versions of the final run
 ```
