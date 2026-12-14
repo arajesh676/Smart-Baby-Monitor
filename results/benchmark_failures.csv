@@ -1,0 +1,2 @@
+model,error
+llava-16bit,RuntimeError: Skipped: insufficient GPU memory for an all-GPU FP16 7B benchmark; use larger GPU and rerun all configurations.

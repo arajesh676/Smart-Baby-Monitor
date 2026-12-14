@@ -1,0 +1,2 @@
+TP,FP,FN,TN,false_alarm_rate,miss_rate,cry_recall,threshold,auc,sec_per_clip
+24,11,0,1165,0.00935374149659864,0.0,1.0,0.02,1.0,0.11228618311800005

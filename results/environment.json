@@ -1,0 +1,6 @@
+{
+  "gpu": "Tesla T4",
+  "gpu_mib": 14912.6875,
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1"
+}

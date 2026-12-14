@@ -1,0 +1,57 @@
+clip,true,pred,frames,frame_accuracy_raw,frame_accuracy_smoothed,cry_alarm,first_alert_sec,label_changes_raw,label_changes_smoothed,model_sec_per_frame
+Sleeping/17684967-hd_1080_1920_30fps.mp4,sleeping,sleeping,6,1.0,1.0,False,,0,0,0.8695074718332307
+Sleeping/19828467-hd_1920_1080_30fps.mp4,sleeping,sleeping,10,1.0,1.0,False,,0,0,0.9038294976000089
+Sleeping/6391718-uhd_2160_3840_24fps (1).mp4,sleeping,sleeping,5,1.0,1.0,False,,0,0,1.0365752480000083
+Sleeping/6391718-uhd_2160_3840_24fps.mp4,sleeping,sleeping,5,1.0,1.0,False,,0,0,1.0041244663999351
+Sleeping/6391719-uhd_3840_2160_24fps.mp4,sleeping,sleeping,5,1.0,1.0,False,,0,0,0.9921495149998009
+Sleeping/6849054-hd_1080_1920_30fps.mp4,sleeping,sleeping,5,0.8,1.0,False,,1,0,0.9218248323999433
+Sleeping/6849058-uhd_3840_2160_24fps.mp4,sleeping,sleeping,4,0.75,0.75,False,,1,1,1.0239780837503076
+Sleeping/7280818-uhd_2160_3840_24fps.mp4,sleeping,sleeping,5,1.0,1.0,False,,0,0,0.9570409436000773
+Sleeping/7280832-uhd_2160_3840_24fps.mp4,sleeping,sleeping,5,1.0,1.0,False,,0,0,0.9763567104001595
+Sleeping/7918430-uhd_3840_2160_25fps.mp4,sleeping,sleeping,6,0.3333333333333333,0.5,False,,1,1,1.0187290138332326
+Sleeping/7918433-uhd_3840_2160_25fps.mp4,sleeping,sleeping,8,1.0,1.0,False,,0,0,1.023948482249864
+Sleeping/8909724-uhd_2160_4096_25fps.mp4,sleeping,sleeping,10,1.0,1.0,False,,0,0,1.005152736500031
+Sleeping/8909762-uhd_4096_2160_25fps.mp4,sleeping,sleeping,10,1.0,1.0,False,,0,0,1.0083354245998635
+Sleeping/istockphoto-2227044444-640_adpp_is.mp4,sleeping,sleeping,3,1.0,1.0,False,,0,0,0.9182709383332318
+Awake/11191507-hd_1920_1080_25fps.mp4,awake,awake,10,0.7,0.8,False,,3,1,0.9431517927999721
+Awake/13818890_3840_2160_30fps.mp4,awake,awake,4,0.75,1.0,False,,1,0,0.9878186122499528
+Awake/20728937-hd_1920_1080_25fps.mp4,awake,awake,10,1.0,1.0,False,,0,0,0.8741601586999422
+Awake/5889561-hd_1920_1080_25fps.mp4,awake,awake,10,1.0,1.0,False,,0,0,0.9040906869000537
+Awake/6250061-uhd_3840_2160_25fps.mp4,awake,awake,5,0.4,0.6,False,,2,2,0.9251541419999739
+Awake/7267515-uhd_2160_3840_24fps.mp4,awake,playing,5,0.0,0.0,False,,2,2,0.9590217373999621
+Awake/7267524-uhd_2160_3840_24fps.mp4,awake,unsure,5,0.0,0.0,False,,0,0,0.9663857219999954
+Awake/7267554-uhd_2160_3840_24fps.mp4,awake,awake,5,0.4,0.2,False,,2,1,1.0429282430000968
+Awake/7279143-uhd_2160_3840_24fps.mp4,awake,awake,5,0.2,0.2,False,,1,1,1.0494500783999683
+Awake/7280807-uhd_2160_3840_24fps.mp4,awake,awake,5,0.8,1.0,False,,2,0,0.9808897590000015
+Awake/7280836-uhd_2160_3840_24fps.mp4,awake,awake,5,0.6,0.6,False,,1,1,0.974852620799993
+Awake/7652909-uhd_2160_3840_25fps.mp4,awake,awake,5,0.8,1.0,False,,2,0,0.9775459609999416
+Awake/8426798-hd_1920_1080_25fps.mp4,awake,awake,9,0.6666666666666666,0.6666666666666666,False,,3,1,0.9588016223334408
+Awake/Screen Recording 2026-12-09 015537.mp4,awake,unsure,5,0.0,0.0,False,,2,0,0.9665850750000573
+playing/15402047-hd_1080_1920_30fps.mp4,playing,playing,6,1.0,1.0,False,,0,0,0.9313656003333411
+playing/3676966-uhd_4096_2160_25fps.mp4,playing,playing,5,1.0,1.0,False,,0,0,0.9587777029999416
+playing/3677123-uhd_4096_2160_25fps.mp4,playing,playing,7,1.0,1.0,False,,0,0,0.9476192758571804
+playing/3677143-uhd_2160_4096_25fps.mp4,playing,playing,4,1.0,1.0,False,,0,0,0.9969729792500175
+playing/4586691-hd_1920_1080_25fps.mp4,playing,playing,7,0.5714285714285714,0.5714285714285714,False,,4,1,0.9221839067143784
+playing/6349074-hd_1080_1920_25fps.mp4,playing,playing,4,1.0,1.0,False,,0,0,0.9698012067500486
+playing/6949128-hd_1920_1080_25fps.mp4,playing,awake,10,0.6,0.3,False,,3,4,0.9502912960999765
+playing/7313306-uhd_2160_4096_25fps.mp4,playing,playing,10,1.0,1.0,False,,0,0,0.9595146208000187
+playing/7313307-uhd_4096_2160_25fps.mp4,playing,playing,10,1.0,1.0,False,,0,0,0.9963895672001399
+playing/7979988-uhd_2160_3840_24fps.mp4,playing,awake,5,0.2,0.0,False,,2,0,1.0116736602000855
+playing/8045028-hd_1080_1920_25fps.mp4,playing,playing,7,1.0,1.0,False,,0,0,0.9708491994284876
+playing/8047229-hd_1920_1080_25fps.mp4,playing,playing,6,0.6666666666666666,0.6666666666666666,False,,2,2,0.9271544131666664
+playing/8426555-hd_1080_1920_25fps.mp4,playing,playing,10,1.0,1.0,False,,0,0,0.8846123424998951
+playing/8426768-hd_1920_1080_25fps.mp4,playing,playing,4,1.0,1.0,False,,0,0,0.8490545062500132
+playing/8779714-uhd_2160_4096_25fps.mp4,playing,playing,7,1.0,1.0,False,,0,0,0.9538103732856403
+playing/8909475-uhd_2160_4096_25fps.mp4,playing,playing,10,0.7,0.8,False,,2,1,0.9761274306000359
+Crying/13254426-hd_1920_1080_30fps.mp4,crying,crying,8,1.0,1.0,True,0.0,0,0,0.944201442749943
+Crying/4087105-uhd_3840_2160_25fps.mp4,crying,awake,5,0.0,0.0,False,,3,2,1.0132316389999687
+Crying/4586690-hd_1920_1080_25fps.mp4,crying,crying,10,0.9,1.0,True,0.0,2,0,0.9029068225000174
+Crying/6264268-uhd_3840_2160_25fps.mp4,crying,crying,6,0.6666666666666666,1.0,True,0.0,1,0,0.9573315265000323
+Crying/6849009-uhd_3840_2160_24fps (1).mp4,crying,crying,9,0.6666666666666666,0.4444444444444444,True,6.005999999999999,5,2,0.9662951316667103
+Crying/6849024-uhd_3840_2160_24fps.mp4,crying,crying,7,0.8571428571428571,1.0,True,0.0,2,0,1.0175321554285932
+Crying/6849032-uhd_3840_2160_24fps.mp4,crying,crying,9,0.4444444444444444,0.4444444444444444,True,0.0,3,1,0.9930006763332434
+Crying/6849056-hd_1080_1920_30fps.mp4,crying,crying,5,0.8,0.8,True,0.0,1,1,0.9135522032001063
+Crying/7652534-uhd_3840_2160_25fps.mp4,crying,crying,6,0.5,0.6666666666666666,True,0.0,1,1,0.9831921613332119
+Crying/Copy of 6391705-uhd_2160_3840_24fps.mp4,crying,crying,5,1.0,1.0,True,0.0,0,0,0.9943856672000038
+Crying/Copy of Screen Recording 2026-12-09 011845.mp4,crying,crying,7,1.0,1.0,True,0.0,0,0,0.9355146015714126
+Crying/Copy of Screen Recording 2026-12-09 013347.mp4,crying,crying,4,1.0,1.0,True,0.0,0,0,0.9634714612500375
