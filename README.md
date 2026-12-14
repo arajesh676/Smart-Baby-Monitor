@@ -34,5 +34,4 @@ Software: PyTorch 2.14.1, Transformers 5.24.1, bitsandbytes 0.50.2, Tesla T4 (15
 ## Data and licensing
 Images were collected from public web sources (Pexels, TikTok, YouTube) and videos mostly from Pexels, for non-commercial academic evaluation. Media files are not redistributed here. ESC-50 is downloaded from its official repository by the notebook.
 
-## Disclaimer
-Academic prototype. Not a safety device and not a substitute for adult supervision.
+
