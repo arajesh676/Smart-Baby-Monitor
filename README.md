@@ -1,3 +1,7 @@
+# Smart Baby Monitor using Vision-Language Models
+
+**Team:** Ankitha Rajesh, Drishti Jaiswal, Eric Xu, Sara Sorokina
+
 Training-free activity recognition (sleeping / awake / playing / crying), one-sentence reports and cry alerts from baby photos, videos and sound, using pretrained models (LLaVA-1.5-7B, Qwen2-VL-2B, CLIP, AST). EC-ENG 535/635 final project, UMass Amherst.
 
 ## Main results (53 held-out test images, 56 test videos, 1,200 ESC-50 test sounds)
